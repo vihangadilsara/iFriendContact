@@ -21,6 +21,7 @@ class AddStudentForm  extends JFrame{
 		titleLabel.setHorizontalAlignment(JLabel.CENTER);
 		add("North",titleLabel);
 		//-------------------------------------------------------------
+		//South Panel
 		
 		JPanel southPanel=new JPanel(new FlowLayout(FlowLayout.RIGHT));
 		btAdd=new JButton("Add Student");
